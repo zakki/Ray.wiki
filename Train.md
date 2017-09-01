@@ -18,3 +18,21 @@ Utilities for training is availabel at https://github.com/zakki/rn-tools
    Since CNTK can't handle over 100GBs data on my PC, I stop cntk every some epochs and I switch data.txt using `loop-v20.sh`
 
 Step 4 is needed by limitation of CNTK 1. If you use CNTK 2, I think there are more sophisticated way that uses Python API.
+
+## Version
+### model3.bin
+"exp-gnugo-value" branch (e.g. Rn.4.9.1) outputs data.txt for model3.bin
+that is trained by ResNetV97.bs and modified TrainV50.cntk.
+```
+safety = [
+  dim = 2888
+  format = "sparse"
+]
+```
+
+### model2.bin
+"nn" branch (e.g. Rn.4.20) outputs data.txt for model2.bin that is trained by TrainV50.cntk and ResNetV91b.bs.
+
+### model.bin
+Rn.3.x outputs data.txt for model.bin that is trained by ResNetV25.ndl TrainValueResNetV20.cntk
+
